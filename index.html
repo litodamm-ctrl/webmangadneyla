@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D'Neyla Manga · Repostería</title>
+<meta name="description" content="D'Neyla Repostería, repostería artesanal en Cartagena desde 1995, ahora en Manga dentro de Bahía Pádel & Social Club. Postres, pudines, Cero Azúcar y tortas por encargo.">
+<meta name="theme-color" content="#46211f">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/logo-badge.png">
+<meta property="og:title" content="D'Neyla · Repostería artesanal desde 1995, ahora en Manga">
+<meta property="og:description" content="Postres, pudines y tortas por encargo dentro de Bahía Pádel & Social Club, Manga. Lunes a sábado, 10 a. m. – 7 p. m.">
+<meta property="og:image" content="img/3-leches-fresa.jpg">
+<meta property="og:locale" content="es_CO">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"D'Neyla Repostería · Manga","telephone":"+57 301 709 5480","foundingDate":"1995","servesCuisine":"Repostería","currenciesAccepted":"COP","paymentAccepted":"Nequi, Daviplata, transferencia, efectivo, datáfono, link de pago","address":{"@type":"PostalAddress","streetAddress":"Calle 29 #18B-29, Manga (Bahía Pádel & Social Club)","addressLocality":"Cartagena de Indias","addressRegion":"Bolívar","addressCountry":"CO"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"19:00"}]}</script>
+<style>
+/*
+VOICE: pastelería de tradición, cálida y orgullosa de su oficio; frases cortas, cero relleno.
+IDEA: la casa de repostería con historia: sello redondo, foto de producto a todo lo ancho, carta que se recorre por especialidades.
+PICTURE: un mosaico inclinado de las tortas reales de D'Neyla que se desliza despacio bajo el titular.
+COLOUR and TYPE: crema, chocolate y blanco, con el rosa frambuesa de D'Neyla como único acento; Nunito redonda en todos los pesos.
+LAYOUT: portada a pantalla completa, tarjetas que montan sobre la foto, carrusel de tarjetas grandes, escenario de categorías, cita, banner de tortas, fichas, pie chocolate con el sello.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#171011);--cream:light-dark(#fff3dc,#241a1a);--cream2:light-dark(#fbe9c8,#2e2120);
+--choco:light-dark(#46211f,#f3dcd2);--ink:light-dark(#3b2a28,#efe4df);--mute:light-dark(#7c6965,#b8a6a1);
+--line:light-dark(#f0e4d6,#33292a);--card:light-dark(#fff,#201617);--rose:light-dark(#b9465f,#ec8ea3);--rosebg:light-dark(#fbe4e7,#3a2228);
+--foot:#3e1d1b;--f:'Nunito',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+h2{font:700 clamp(36px,4.6vw,56px)/1.05 var(--f);color:var(--choco);margin:0 0 16px;letter-spacing:-.015em;text-wrap:balance}
+.center{text-align:center;margin-inline:auto}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.lead b{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.pill .ar{transition:transform .2s}.pill:hover .ar{transform:translateX(4px)}
+.pill.line{border-color:rgba(255,255,255,.85);color:#fff;background:transparent}
+.pill.line:hover{background:#fff;color:#46211f}
+.pill.rose{background:var(--rose);color:#fff}
+.pill.rose:hover{filter:brightness(1.08)}
+.pill.cream{background:var(--cream2);color:var(--choco)}
+.pill.cream:hover{background:var(--rose);color:#fff}
+.pill.dark{border-color:var(--choco);color:var(--choco)}
+.pill.dark:hover{background:var(--choco);color:var(--bg)}
+.fine{font-size:14px;color:var(--mute);margin:10px 0 0}
+
+/* intro de carga */
+.loader{position:fixed;inset:0;z-index:100;background:#fff3dc;display:grid;place-items:center;transition:opacity .6s ease,visibility 0s .6s}
+.loader.out{opacity:0;visibility:hidden}
+.lgb{width:min(260px,56vw);aspect-ratio:1;border-radius:50%;background:#df8a99;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(150,60,80,.25);animation:rise .9s ease both}
+.lgb img{width:82%;height:auto}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+
+/* cabecera */
+.top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:8px;min-height:80px;padding:0 max(5vw,16px) 0 calc(max(5vw,16px) + 166px);color:#fff;transition:background .3s,min-height .3s,box-shadow .3s,color .3s}
+.top.solid{background:var(--cream);color:var(--choco);min-height:68px;box-shadow:0 6px 24px rgba(70,33,31,.08)}
+.badge{position:absolute;left:max(5vw,16px);top:18px;width:152px;height:152px;border-radius:50%;background:#df8a99;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 10px 30px rgba(40,15,12,.18);transition:transform .35s ease;transform-origin:top left}
+.badge img,.fbadge img{width:84%;height:auto}
+.top.solid .badge{transform:scale(.46) translateY(-14px)}
+.nav{display:flex;gap:2px;margin-left:auto}
+.nav a{padding:10px 14px;text-decoration:none;font-weight:600;font-size:16px;border-radius:999px;display:flex;align-items:center;gap:6px}
+.nav a:hover{background:rgba(255,255,255,.14)}
+.top.solid .nav a:hover{background:var(--cream2)}
+.bag{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-left:8px;padding:0 6px 0 18px;border-radius:999px;border:0;background:#fff3dc;color:#46211f;font-weight:700;cursor:pointer}
+.top.solid .bag{background:var(--choco);color:var(--bg)}
+.bag em{font-style:normal;min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--rose);color:#fff;display:grid;place-items:center;font-size:13px}
+.bag.pop em{animation:pop .4s ease}@keyframes pop{40%{transform:scale(1.3)}}
+@media(max-width:940px){.nav{display:none}.bag{margin-left:auto}}
+@media(max-width:600px){.top{padding-left:max(5vw,16px);min-height:68px}.badge{width:96px;height:96px;top:12px}.top.solid .badge{transform:scale(.62) translateY(-6px)}.bag .bt{display:none}.bag{padding-left:8px}}
+
+/* portada */
+.hero{position:relative;min-height:max(640px,100svh);overflow:hidden;background:#46211f;color:#fff;display:flex;align-items:center}
+.mosaic{position:absolute;left:-30%;right:-30%;top:-40%;bottom:-40%;transform:rotate(-14deg);display:grid;align-content:center;gap:20px}
+.mrow{display:flex;gap:20px;width:max-content;animation:drift 90s linear infinite}
+.mrow:nth-child(2){animation-direction:reverse;margin-left:-160px}
+.mrow img{width:330px;height:220px;object-fit:cover;border-radius:22px;flex:none}
+@keyframes drift{to{transform:translateX(-50%)}}
+.shade{position:absolute;inset:0;background:linear-gradient(95deg,rgba(55,22,20,.93) 0%,rgba(55,22,20,.8) 38%,rgba(55,22,20,.35) 68%,rgba(55,22,20,.12) 100%)}
+.hin{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:170px max(5vw,16px) 150px}
+.hero h1{font:700 clamp(44px,6.6vw,92px)/1.02 var(--f);letter-spacing:-.025em;margin:0 0 22px;max-width:13ch;text-wrap:balance}
+.hero p{font:300 clamp(19px,2vw,26px)/1.35 var(--f);margin:0 0 34px;max-width:34ch;color:#fbeee6}
+.hcta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){.shade{background:linear-gradient(180deg,rgba(55,22,20,.55) 0%,rgba(55,22,20,.82) 40%,rgba(55,22,20,.82) 75%,rgba(55,22,20,.6) 100%)}.hin{padding:150px 16px 120px}.mosaic{top:-20%;bottom:-20%}.mrow img{width:220px;height:150px}}
+
+/* intro */
+.intro{position:relative;z-index:2;padding-bottom:clamp(56px,7vw,100px)}
+.igrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.itx{padding-top:56px}
+.itx .sm{font-size:15px;color:var(--mute);max-width:56ch;margin:0 0 20px}
+.itx .sm b{color:var(--choco)}
+.itx .big{font:600 clamp(20px,2vw,25px)/1.4 var(--f);color:var(--choco);margin:0;max-width:30ch}
+.icards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:-110px}
+.ic{border-radius:22px;padding:22px 20px;box-shadow:0 18px 40px rgba(70,33,31,.12);text-decoration:none;display:flex;flex-direction:column}
+.ic .lbl{font-size:15px;font-weight:600;text-align:center;margin-bottom:12px}
+.fav{background:var(--card);color:var(--choco)}
+.fav img{aspect-ratio:4/3;object-fit:cover;border-radius:14px;width:100%;height:auto;transition:transform .4s}
+.fav:hover img{transform:scale(1.03)}
+.fav b{display:block;text-align:center;font-size:20px;line-height:1.2;margin-top:14px}
+.fav small{display:block;text-align:center;color:var(--mute);font-size:15px;margin-top:4px}
+.new{background:var(--rose);color:#fff;justify-content:center;text-align:center}
+.new .lbl{font-size:17px}
+.new p{margin:0 0 10px;font-size:17px;line-height:1.45}
+.new p:last-child{margin:0;opacity:.9;font-size:15px}
+@media(max-width:860px){.igrid{grid-template-columns:minmax(0,1fr)}.icards{margin-top:0;order:-1;transform:translateY(-70px);margin-bottom:-40px}.itx{padding-top:0}}
+@media(max-width:460px){.icards{grid-template-columns:1fr}}
+
+/* carrusel */
+.stories{padding:clamp(48px,6vw,90px) 0}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 40px;margin-bottom:34px}
+.shead p{font:400 clamp(18px,1.8vw,22px)/1.35 var(--f);color:var(--choco);margin:0;max-width:24ch}
+.track{--pl:calc(max(5vw,16px) + max(0px,(100vw - 1240px)/2));display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(5vw,16px) 6px var(--pl);scroll-padding-left:var(--pl);cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.st{position:relative;flex:0 0 min(560px,84vw);aspect-ratio:4/3;border-radius:22px;overflow:hidden;scroll-snap-align:start;color:#fff;background:#46211f}
+.st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.st:hover img{transform:scale(1.04)}
+.st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,14,12,.62) 0%,rgba(40,14,12,0) 45%,rgba(40,14,12,.5) 100%)}
+.st h3{position:absolute;z-index:1;left:26px;right:26px;top:22px;margin:0;font:600 clamp(26px,2.6vw,34px)/1.12 var(--f);text-wrap:balance}
+.st p{position:absolute;z-index:1;left:26px;right:26px;bottom:20px;margin:0;font-size:16px;color:#fbeee6;max-width:40ch}
+.st.solid{background:var(--rose)}.st.solid::after{display:none}
+.st.solid p{font-size:19px;line-height:1.45;bottom:auto;top:110px}
+.st.solid .pill{position:absolute;z-index:1;left:26px;bottom:24px}
+.prog{display:flex;align-items:center;gap:18px;margin-top:26px}
+.bar{flex:1;height:2px;background:var(--line);position:relative;border-radius:2px}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--rose);border-radius:2px}
+.arrows{display:flex;gap:8px}
+.arrows button,.gnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--choco);font-size:20px;cursor:pointer}
+.arrows button:hover,.gnav button:hover{border-color:var(--choco)}
+
+/* carta */
+.carta{padding:clamp(56px,7vw,110px) 0 clamp(40px,5vw,80px)}
+.stage{position:relative;margin-top:36px;border-radius:24px;overflow:hidden;min-height:clamp(440px,52vw,620px);background:#46211f;color:#fff;display:flex;flex-direction:column}
+.stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s ease}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(45,17,15,.78) 0%,rgba(45,17,15,.35) 50%,rgba(45,17,15,0) 80%);pointer-events:none}
+.stx{position:relative;z-index:1;padding:clamp(28px,4vw,52px);max-width:560px;flex:1}
+.stx h3{font:700 clamp(40px,5vw,64px)/1 var(--f);margin:0 0 14px;letter-spacing:-.02em}
+.stx p{margin:0 0 24px;font-size:17px;color:#fbeee6;max-width:40ch}
+.switch{position:relative;z-index:2;margin:0 clamp(12px,3vw,40px) clamp(12px,2.4vw,28px) auto;width:min(860px,calc(100% - 24px));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:10px;gap:4px}
+.sw{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 4px 6px;border-radius:12px;color:var(--mute);font-size:14px;font-weight:600;line-height:1.2;text-align:center}
+.sw img{width:64px;height:46px;object-fit:cover;border-radius:10px;opacity:.75;transition:transform .25s,opacity .25s}
+.sw:hover img{opacity:1}
+.sw[aria-selected=true]{color:var(--choco)}
+.sw[aria-selected=true] img{opacity:1;transform:translateY(-6px) scale(1.12);box-shadow:0 8px 16px rgba(70,33,31,.25)}
+@media(max-width:700px){.switch{grid-template-columns:repeat(5,minmax(76px,1fr));overflow-x:auto;scrollbar-width:none}.sw img{width:52px;height:40px}}
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;margin:48px 0 8px}
+.ghead h3{font:700 28px/1.1 var(--f);color:var(--choco);margin:0}
+.ghead p{margin:0;color:var(--mute);font-size:15px}
+.sg{font-weight:700;color:var(--rose);font-size:15px;margin:30px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.it{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 10px 30px rgba(70,33,31,.06);display:flex;flex-direction:column;animation:fadeup .45s ease both}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}}
+.ph{position:relative;margin:0;aspect-ratio:4/3;background:var(--cream);display:grid;place-items:center;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.it:hover .ph img{transform:scale(1.04)}
+.ph svg{width:58px;height:58px;color:var(--rose);opacity:.55}
+.bd{padding:16px 18px 12px;display:flex;flex-direction:column;flex:1}
+.bd h4{margin:0 0 8px;font:700 19px/1.25 var(--f);color:var(--choco)}
+.sz{margin-top:auto}
+.add{width:100%;display:flex;align-items:center;gap:10px;min-height:44px;padding:0;background:none;border:0;border-top:1px solid var(--line);cursor:pointer;text-align:left}
+.add span{color:var(--mute);flex:1;font-size:15px}
+.add b{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--choco)}
+.add i{width:28px;height:28px;border-radius:50%;background:var(--rosebg);color:var(--rose);display:grid;place-items:center;flex:none;font-style:normal;transition:background .15s,color .15s}
+.add i::before{content:"+";font-weight:800;font-size:17px;line-height:1;margin-top:-1px}
+.add:hover i,.add.ok i{background:var(--rose);color:#fff}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr);gap:14px}.it{display:grid;grid-template-columns:112px minmax(0,1fr)}.ph{aspect-ratio:auto;min-height:100%}.bd{padding:12px 14px 6px}.bd h4{font-size:17px;margin-bottom:2px}}
+
+/* cita */
+.quote{padding:clamp(64px,9vw,140px) 0}
+.quote blockquote{margin:0 0 0 auto;max-width:1000px;text-align:right}
+.quote p{font:300 clamp(30px,4.2vw,54px)/1.18 var(--f);color:var(--choco);margin:0 0 20px;text-wrap:balance}
+.quote cite{font-style:normal;color:var(--mute)}
+
+/* tortas */
+.banner{position:relative;border-radius:24px;overflow:hidden;min-height:clamp(420px,46vw,560px);color:#fff;display:flex;align-items:flex-start;background:#46211f}
+.banner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(45,17,15,.85) 0%,rgba(45,17,15,.55) 42%,rgba(45,17,15,.05) 75%)}
+.bin{position:relative;z-index:1;padding:clamp(28px,4.5vw,60px);max-width:600px}
+.bin h2{color:#fff}
+.bin p{color:#fbeee6;font-size:17px;margin:0 0 26px;max-width:44ch}
+.tlow{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);margin-top:44px;align-items:start}
+.gt{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}
+.gt::-webkit-scrollbar{display:none}
+.gt figure{flex:0 0 min(250px,70%);margin:0;scroll-snap-align:start;aspect-ratio:2/3;border-radius:18px;overflow:hidden;background:var(--cream)}
+.gt img{width:100%;height:100%;object-fit:cover}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.qf{background:var(--cream);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+.qf h3{margin:0;font:700 22px/1.2 var(--f);color:var(--choco)}
+label{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--choco)}
+input,textarea{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card);font-size:16px;font-weight:400;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--rose)}
+textarea{min-height:auto;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:600;font-size:14px;color:var(--choco);margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;position:relative}
+.chips input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:14px;color:var(--ink)}
+.chips input:checked+span{background:var(--choco);border-color:var(--choco);color:var(--bg)}
+.chips input:focus-visible+span{outline:2px solid var(--rose);outline-offset:3px}
+@media(max-width:860px){.tlow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.two{grid-template-columns:1fr}}
+
+/* antes de pedir */
+.know{padding:clamp(64px,8vw,120px) 0}
+.kgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.kc{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 14px 34px rgba(70,33,31,.08);text-align:left;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;color:inherit}
+.kc .kp{position:relative;aspect-ratio:3/2;overflow:hidden}
+.kc .kp img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.kc:hover .kp img{transform:scale(1.04)}
+.tag{position:absolute;left:14px;top:14px;background:var(--rose);color:#fff;font-size:13px;font-weight:700;padding:5px 12px;border-radius:8px}
+.kc h3{margin:18px 20px 14px;font:600 23px/1.2 var(--f);color:var(--choco)}
+.kc dl{margin:auto 20px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;padding-top:14px;border-top:1px solid var(--line)}
+.kc dt{font-weight:800;color:var(--choco)}.kc dd{margin:0;color:var(--mute)}
+@media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* preguntas */
+.faqb{background:var(--cream);padding:clamp(56px,7vw,100px) 0}
+.fgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
+.faq details{border-bottom:1px solid var(--cream2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-weight:700;font-size:17px;color:var(--choco)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;color:var(--rose);flex:none;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 18px;color:var(--mute);max-width:64ch}
+@media(max-width:820px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* pie */
+footer{position:relative;background:var(--foot);color:#e9d6cc;border-radius:36px 36px 0 0;margin-top:80px;padding:110px 0 28px;font-size:15px}
+.fbadge{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:#df8a99;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 0 0 8px var(--bg)}
+.fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:32px}
+footer h3{font:600 20px/1.2 var(--f);color:#fff;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+footer p{margin:0 0 10px}
+footer .pill{margin-top:8px}
+.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid rgba(255,255,255,.14);margin-top:48px;padding-top:20px;font-size:13px;color:#bfa79c}
+@media(max-width:900px){.fcols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fcols{grid-template-columns:1fr}}
+
+/* pedido */
+.scrim{position:fixed;inset:0;background:rgba(40,15,12,.42);z-index:45}
+.tk{position:fixed;top:0;right:0;bottom:0;width:min(450px,100%);z-index:50;background:var(--bg);padding:0 24px 32px;overflow-y:auto;transform:translateX(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s linear .35s;visibility:hidden;box-shadow:-20px 0 60px rgba(40,15,12,.15)}
+.tk.open{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.tkh{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0 16px;border-bottom:1px solid var(--line);z-index:1}
+.tkh b{font:800 26px/1 var(--f);color:var(--choco);display:block}
+.tkh small{color:var(--mute);font-size:13px}
+.x{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);font-size:20px;cursor:pointer}
+.ln{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center;animation:fadeup .3s ease}
+.ln img,.ln .np{width:52px;height:52px;border-radius:10px;object-fit:cover;grid-row:span 2;background:var(--cream)}
+.ln b{font-weight:700;color:var(--choco);line-height:1.25}
+.ln small{display:block;color:var(--mute);font-size:13px}
+.ln .lv{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--choco)}
+.qt{display:flex;align-items:center;gap:2px}
+.qt button{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);font-size:16px;font-weight:700;cursor:pointer}
+.qt output{min-width:28px;text-align:center;font-weight:700}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;color:var(--mute)}
+.tot b{font-size:24px;color:var(--choco);font-weight:800;font-variant-numeric:tabular-nums}
+.none{color:var(--mute);padding:24px 0;margin:0}
+.form{display:grid;gap:16px;border-top:1px solid var(--line);padding-top:20px}
+.hint{margin:-8px 0 0;font-size:13px;color:var(--mute)}
+.hint.warn,.err{color:var(--rose);font-weight:600}
+.err{font-size:14px;margin:0}
+.go{width:100%;justify-content:center}
+.go[aria-disabled=true]{opacity:.45}
+.clr{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px;padding:0;font-size:14px;justify-self:start}
+.fab{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;justify-content:space-between;align-items:center;min-height:56px;padding:0 22px;border-radius:999px;border:0;background:var(--choco);color:var(--bg);font-weight:700;font-size:15px;box-shadow:0 10px 30px rgba(40,15,12,.3);cursor:pointer}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:60;display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 24px);background:#46211f;color:#fff;padding:8px 10px 8px 18px;border-radius:999px;font-size:15px;font-weight:600;opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility 0s .3s}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .3s,opacity .3s}
+.toast button{background:none;border:0;color:#ffc9d4;font-weight:800;cursor:pointer;min-height:40px;padding:0 6px}
+@media(max-width:940px){.fab.on{display:flex}.toast{bottom:80px}}
+@media(max-width:600px){.tk{top:auto;height:92dvh;width:100%;border-radius:22px 22px 0 0;transform:translateY(102%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.loader{display:none}}
+</style>
+</head>
+<body>
+<div class="loader" id="ld" aria-hidden="true"><div class="lgb"><img src="img/logo-dneyla.png" alt="" width="640" height="640"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-cake" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M10 52V36l44-14v30z"/><path d="M10 44h44"/><circle cx="46" cy="16" r="4"/></g></symbol>
+ <symbol id="i-cookie" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="32" cy="32" r="22"/><circle cx="25" cy="25" r="2"/><circle cx="39" cy="24" r="2"/><circle cx="36" cy="39" r="2"/><circle cx="23" cy="38" r="2"/></g></symbol>
+</svg>
+
+<header class="top" id="top">
+ <a class="badge" href="#inicio" aria-label="D'Neyla, volver al inicio"><img src="img/logo-dneyla.png" alt="D'Neyla Repostería, desde 1995" width="640" height="640"></a>
+ <nav class="nav" aria-label="Secciones"><a href="#carta">Carta</a><a href="#tortas">Tortas por encargo</a><a href="#preguntas">Preguntas</a><a href="#visitanos">Visítanos</a></nav>
+ <button class="bag" id="bag" type="button" aria-haspopup="dialog" aria-controls="tk"><span class="bt" id="bagt">Tu pedido</span><em id="bagn">0</em></button>
+</header>
+
+<section class="hero" id="inicio" aria-labelledby="h1">
+ <div class="mosaic" id="mosaic" aria-hidden="true"></div>
+ <div class="shade"></div>
+ <div class="hin">
+  <h1 id="h1">Repostería artesanal hecha en Cartagena desde 1995</h1>
+  <p>Y ahora también en Manga, dentro de Bahía Pádel &amp; Social Club.</p>
+  <div class="hcta"><a class="pill rose" href="#carta">Ver la carta <span class="ar">→</span></a><a class="pill line wa" href="https://wa.me/573017095480" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+ </div>
+</section>
+
+<section class="intro">
+ <div class="wrap igrid">
+  <div class="itx">
+   <p class="sm"><b>Desde 1995, D'Neyla</b> prepara postres, pudines y tortas con las recetas de la casa. El punto de Manga trae la misma carta, con los mismos precios, a la cuarta avenida.</p>
+   <p class="big">Para el antojo de después del partido, el cumpleaños de la oficina o la celebración en casa.</p>
+  </div>
+  <div class="icards">
+   <a class="ic fav" href="#carta" data-go="postres"><span class="lbl">Clásico de la casa</span><img src="img/3-leches-fresa.jpg" alt="Tres leches de fresa de D'Neyla" width="1100" height="733"><b>Tres leches fresa</b><small>desde $54.000</small></a>
+   <div class="ic new"><span class="lbl">Nuevo en Manga</span><p>Calle 29 #18B-29, dentro de Bahía Pádel &amp; Social Club</p><p>Lunes a sábado<br>10 a. m. – 7 p. m.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="stories" aria-labelledby="h-st">
+ <div class="wrap shead"><h2 id="h-st">Hecho en casa</h2><p>Lo que lleva cada postre de D'Neyla a tu mesa</p></div>
+ <div class="track" id="track" tabindex="0" aria-label="Historias de D'Neyla">
+  <article class="st"><img src="img/3-leches-chocolate.jpg" alt="" loading="lazy"><h3>Recetas de la casa desde 1995</h3><p>Tres leches, selva negra, napoleón y pudines que se preparan como siempre.</p></article>
+  <article class="st"><img src="img/dneyla-pedidos-especiales-18.jpg" alt="" loading="lazy" style="object-position:50% 30%"><h3>Tortas para cada celebración</h3><p>Bodas, bautizos, grados y cumpleaños, diseñadas contigo.</p></article>
+  <article class="st"><img src="img/cero-azucar-chocolate-con-arequipe.jpg" alt="" loading="lazy"><h3>Línea Cero Azúcar</h3><p>Pudines, pionono, tres leches y galletería elaborados sin azúcar.</p></article>
+  <article class="st"><img src="img/empacado-arquipe.jpg" alt="" loading="lazy"><h3>Empacados para llevar</h3><p>Porciones de 5 y 8 onzas, listas el mismo día.</p></article>
+  <article class="st solid"><h3>Ahora en Bahía Pádel</h3><p>Pasa después de jugar o pide desde la cancha: tu postre te espera en el punto de Manga.</p><a class="pill line" href="#visitanos">Cómo llegar <span class="ar">→</span></a></article>
+ </div>
+ <div class="wrap prog"><div class="bar"><i id="barI"></i></div><div class="arrows"><button type="button" id="tp" aria-label="Anterior">‹</button><button type="button" id="tn" aria-label="Siguiente">›</button></div></div>
+</section>
+
+<section class="carta" id="carta" aria-labelledby="h-carta">
+ <div class="wrap">
+  <h2 id="h-carta" class="center" style="text-align:center">Nuestra carta</h2>
+  <p class="lead center" style="text-align:center">Los mismos postres y los mismos precios del Centro, ahora en Manga. <b>Elige una especialidad</b>, toca la presentación que quieres y arma tu pedido para enviarlo por WhatsApp.</p>
+  <div class="stage" id="stage">
+   <img id="stimg" src="img/3-leches-chocolate.jpg" alt="">
+   <div class="stx"><h3 id="sttl">Postres</h3><p id="stnote"></p><a class="pill line" href="#grid" id="stgo">Ver la carta <span class="ar">↓</span></a></div>
+   <div class="switch" id="switch" role="tablist" aria-label="Especialidades"></div>
+  </div>
+  <div class="ghead"><h3 id="gttl">Postres</h3><p id="gnote"></p></div>
+  <div id="grid" role="tabpanel" aria-labelledby="gttl"></div>
+ </div>
+</section>
+
+<section class="quote">
+ <div class="wrap"><blockquote><p>“Las recetas de la casa, desde 1995. Ahora también en Manga.”</p><cite>D'Neyla Repostería</cite></blockquote></div>
+</section>
+
+<section id="tortas" aria-labelledby="h-tor">
+ <div class="wrap">
+  <div class="banner"><img src="img/dneyla-pedidos-especiales-25.jpg" alt="Torta personalizada de D'Neyla" loading="lazy">
+   <div class="bin"><h2 id="h-tor">Tortas por encargo</h2><p>Cumpleaños, bodas, grados, baby showers. Mándanos la idea, con una foto o como te la imagines; definimos contigo sabor, tamaño y decoración, y la dejamos lista para el día.</p><a class="pill line" href="#qf">Cotizar mi torta <span class="ar">→</span></a></div>
+  </div>
+  <div class="tlow">
+   <div><div class="gt" id="gt" tabindex="0" aria-label="Tortas que hemos hecho"></div><div class="gnav"><button type="button" id="gp" aria-label="Fotos anteriores">‹</button><button type="button" id="gn" aria-label="Más fotos">›</button></div></div>
+   <form class="qf" id="qf">
+    <h3>Cuéntanos de tu torta</h3>
+    <fieldset><legend>Ocasión</legend><div class="chips" id="occ"></div></fieldset>
+    <div class="two"><label>Fecha<input type="date" id="qd"></label><label>Personas<input type="number" id="qp" min="1" inputmode="numeric" placeholder="Ej.: 20"></label></div>
+    <label>La idea<textarea id="qi" rows="3" placeholder="Colores, sabor, tema, el mensaje que lleva…"></textarea></label>
+    <div><a class="pill rose" id="qgo" href="https://wa.me/573017095480" target="_blank" rel="noopener">Cotizar por WhatsApp <span class="ar">→</span></a><p class="fine">Se cotiza según el diseño. Escríbenos con varios días de anticipación; si tienes una foto de referencia, la mandas en el chat.</p></div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section class="know" aria-labelledby="h-know">
+ <div class="wrap">
+  <h2 id="h-know" style="text-align:center">Antes de pedir</h2>
+  <p class="lead center" style="text-align:center">Cada especialidad tiene su tiempo. Así sabes con cuánta anticipación escribirnos.</p>
+  <div class="kgrid" id="kgrid"></div>
+  <p style="text-align:center;margin-top:36px"><a class="pill cream" href="#carta">Ver toda la carta <span class="ar">→</span></a></p>
+ </div>
+</section>
+
+<section class="faqb" id="preguntas" aria-labelledby="h-faq">
+ <div class="wrap fgrid">
+  <h2 id="h-faq">Preguntas frecuentes</h2>
+  <div class="faq">
+   <details><summary>¿Con cuánta anticipación debo pedir?</summary><p>Los postres y empacados salen el mismo día, según existencias. Los pudines necesitan al menos 1 día de anticipación y la línea Cero Azúcar, al menos 3 días. Para tortas personalizadas, escríbenos con varios días de antelación.</p></details>
+   <details><summary>¿Hacen tortas personalizadas?</summary><p>Sí. Para cumpleaños, bodas, grados, baby showers y cualquier celebración. Nos envías una imagen o nos cuentas la idea por WhatsApp, ajustamos contigo sabores, tamaño y decoración, y coordinamos la entrega.</p></details>
+   <details><summary>¿Dónde queda el punto de Manga?</summary><p>Dentro de Bahía Pádel &amp; Social Club, Calle 29 #18B-29, en Manga, sobre la cuarta avenida al lado de la veterinaria Mascotas.</p></details>
+   <details><summary>¿Qué es la línea Cero Azúcar?</summary><p>Es nuestra repostería elaborada sin azúcar: pudines, pionono, tres leches, galletas rizadas, panderos, cocadas y cubanos. Se pide con al menos 3 días de anticipación.</p></details>
+   <details><summary>¿Hacen domicilios?</summary><p>Sí, en Cartagena. Arma tu pedido, elige “Domicilio” y escribe la dirección; al confirmar por WhatsApp te decimos el valor del envío. También puedes recogerlo en el punto de Manga.</p></details>
+   <details><summary>¿Cómo pago?</summary><p>Con Nequi, Daviplata, transferencia bancaria, efectivo, datáfono o link de pago. Te confirmamos el pago por WhatsApp antes de preparar o despachar.</p></details>
+  </div>
+ </div>
+</section>
+
+<footer id="visitanos">
+ <a class="fbadge" href="#inicio" aria-label="D'Neyla, volver al inicio"><img src="img/logo-dneyla.png" alt="D'Neyla Repostería, desde 1995" width="640" height="640"></a>
+ <div class="wrap">
+  <div class="fcols">
+   <div><h3>Punto Manga</h3><p>Calle 29 #18B-29, Manga<br>Dentro de Bahía Pádel &amp; Social Club, cuarta avenida, al lado de la veterinaria Mascotas.<br>Cartagena de Indias</p><a class="pill line" href="https://www.google.com/maps/search/?api=1&amp;query=Bah%C3%ADa%20P%C3%A1del%20Social%20Club%20Calle%2029%2018B-29%20Manga%20Cartagena" target="_blank" rel="noopener">Cómo llegar <span class="ar">→</span></a></div>
+   <div><h3>Horario</h3><p>Lunes a sábado<br>10:00 a. m. – 7:00 p. m.</p><p>Domingo: cerrado</p></div>
+   <div><h3>Carta</h3><ul id="fcats"></ul></div>
+   <div><h3>Pedidos</h3><p>WhatsApp <a class="wa" href="https://wa.me/573017095480" target="_blank" rel="noopener">+57 301 709 5480</a></p><p>Recoges en Manga o te lo llevamos a domicilio en Cartagena.</p><p>Nequi · Daviplata · Transferencia · Efectivo · Datáfono · Link de pago</p></div>
+  </div>
+  <div class="fbar"><span>© <span id="yr"></span> D'Neyla Repostería · Repostería artesanal desde 1995</span><span>Precios en pesos colombianos (COP)</span></div>
+ </div>
+</footer>
+
+<button class="fab" id="fab" type="button" aria-controls="tk"><span id="fabn">Ver pedido</span><span id="fabt"></span></button>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="tk" id="tk" role="dialog" aria-modal="true" aria-labelledby="tkt">
+ <div class="tkh"><div><b id="tkt">Tu pedido</b><small>D'Neyla · punto Manga</small></div><button class="x" id="tkx" type="button" aria-label="Cerrar pedido">×</button></div>
+ <div id="lines"></div>
+ <div class="tot" id="totw"><span>Total productos</span><b id="sum">$0</b></div>
+ <div class="form" id="form">
+  <fieldset><legend>Entrega</legend><div class="chips"><label><input type="radio" name="ent" value="rec" checked><span>Recojo en Manga</span></label><label><input type="radio" name="ent" value="dom"><span>Domicilio</span></label></div></fieldset>
+  <label id="dirw" hidden>Dirección de entrega<input id="dir" autocomplete="street-address" placeholder="Barrio, calle y número"></label>
+  <label>¿Para qué día?<input type="date" id="fecha"></label>
+  <p class="hint" id="fh"></p>
+  <label>Tu nombre<input id="nom" autocomplete="name"></label>
+  <label>Notas<textarea id="nota" rows="2" placeholder="Mensaje en la torta, hora aproximada, alergias…"></textarea></label>
+  <p class="err" id="ferr" hidden></p>
+  <a class="pill rose go" id="go" href="https://wa.me/573017095480" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+  <p class="fine">Te confirmamos disponibilidad, pago y entrega por WhatsApp. El domicilio se cobra aparte.</p>
+  <button class="clr" id="clr" type="button">Vaciar pedido</button>
+ </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastt"></span><button type="button" id="undo">Deshacer</button><button type="button" id="see">Ver pedido</button></div>
+
+<script>
+{
+const WA='573017095480',IMG='img/',KEY='dneyla-manga-pedido';
+const SZ={u:'Unidad',q:'¼ libra',h:'½ libra',l:'1 libra',o5:'5 onzas',o8:'8 onzas'};
+const ORDER=['u','o5','o8','q','h','l'];
+const CATS=[
+ {id:'postres',t:'Postres',one:'Postre',lead:0,ic:'cake',stage:'3-leches-chocolate.jpg',thumb:'3-leches-fresa.jpg',note:'En ¼, ½ y 1 libra. Salen el mismo día, según existencias.',items:[
+  ['Pionono','pionono.jpg',{q:39,h:50,l:72}],
+  ['Genovesa','3-leches-genovesa.jpg',{q:53,h:70,l:104}],
+  ['Manjar español','manjar-esapanol.jpg',{q:46,h:61,l:83}],
+  ['Napoleón','napoleon.jpg',{q:40,h:55,l:70}],
+  ['Trufa de Chocolate','trufas.jpg',{q:41,h:66,l:91}],
+  ['Selva Negra','selva-negra-.jpg',{q:42,h:66,l:88}],
+  ['Tres leches arequipe','arequipe-3-leches-.jpg',{q:54,h:72,l:105}],
+  ['Tres leches fresa','3-leches-fresa.jpg',{q:54,h:72,l:105}],
+  ['Tres leches chocolate','3-leches-chocolate.jpg',{q:52,h:68,l:103}],
+  ['Flan de caramelo','flan-de-caramelo-1.jpg',{h:62,l:97}],
+  ['Pasión de Maracuyá','muss-de-maracuya.jpg',{q:40,h:60,l:85}],
+  ['Pasión de Chocolate','',{q:40,h:60,l:85}]]},
+ {id:'pudines',t:'Pudines',one:'Pudín',lead:1,ic:'cake',stage:'chocolate.jpg',thumb:'red-velvet.jpg',note:'Por libra, en ¼, ½ o 1 según el sabor. Pídelos con un día de anticipación.',items:[
+  ['Vainilla','vainilla-dama.jpg',{q:32,h:42,l:64}],
+  ['Naranja','naranja-masculina.jpg',{q:32,h:42,l:64}],
+  ['Vainilla con Arequipe','vainilla-con-arequipe.jpg',{q:35,h:51,l:74}],
+  ['Chocomaní','chocomani.jpg',{q:35,h:51,l:74}],
+  ['Chocolate','chocolate.jpg',{q:35,h:51,l:74}],
+  ['Combinado','new-catalogo-dnyela-033.jpg',{q:34,h:47,l:67}],
+  ['Galleta Oreo','galleta-oreo.jpg',{q:34,h:47,l:67}],
+  ['Zanahoria','zanahoria.jpg',{h:50,l:79}],
+  ['Pudín de Ciruela','ciruela-.jpg',{h:78,l:100}],
+  ['Red Velvet','red-velvet.jpg',{h:53,l:70}],
+  ['Choco Arequipe','choco-arequipe.jpg',{q:35,h:51,l:74}]]},
+ {id:'cero',t:'Cero Azúcar',one:'Cero Azúcar',lead:3,ic:'cookie',stage:'cero-azucar-vainilla-con-chia.jpg',thumb:'cocada.jpg',note:'Repostería elaborada sin azúcar. Pídela con 3 días de anticipación.',items:[
+  ['Galletas Rizadas','risada.jpg',{u:13},'Por unidad'],
+  ['Panderos','pandero.jpg',{u:13},'Por unidad'],
+  ['Cubanos','',{u:15},'Por unidad'],
+  ['Cocadas','cocada.jpg',{u:15},'Por unidad'],
+  ['Vainilla con Chocolate','cero-azucar-vainilla-con-chocolate.jpg',{q:34,h:44},'En ¼ y ½ libra'],
+  ['Vainilla Chía','cero-azucar-vainilla-con-chia.jpg',{q:34,h:44},'En ¼ y ½ libra'],
+  ['Vainilla Coco','cero-azucar-vainilla-con-coco.jpg',{q:34,h:44},'En ¼ y ½ libra'],
+  ['Chocolate con Arequipe','cero-azucar-chocolate-con-arequipe.jpg',{q:34,h:44},'En ¼ y ½ libra'],
+  ['Vainilla con Fresa','cero-azucar-vainilla-con-fresa.jpg',{q:34,h:44},'En ¼ y ½ libra'],
+  ['Vainilla con Semillas de Girasol','cero-azucar-vainilla-con-girasol.jpg',{q:34,h:44},'En ¼ y ½ libra'],
+  ['Pionono','pionono.jpg',{h:43,l:63},'En ½ y 1 libra'],
+  ['Tres Leches','',{h:53,l:78},'En ½ y 1 libra'],
+  ['Naranja','',{h:38,l:58},'En ½ y 1 libra'],
+  ['Frutos Rojos','',{h:38,l:58},'En ½ y 1 libra'],
+  ['Vainilla','',{h:38,l:58},'En ½ y 1 libra'],
+  ['Combinado','',{h:38,l:58},'En ½ y 1 libra']]},
+ {id:'empacados',t:'Empacados',one:'Empacado',lead:0,ic:'cake',stage:'empacado-chocolate.jpg',thumb:'empacado-arquipe.jpg',note:'Porciones individuales de 5 y 8 onzas, listas para llevar.',items:[
+  ['Tres Leches Tradicional','empacado-tradicional.jpg',{o5:10}],
+  ['Tres Leches Chocolate','empacado-chocolate.jpg',{o5:10}],
+  ['Tres Leches Arequipe','empacado-arquipe.jpg',{o5:10,o8:23}],
+  ['Napoleón','dneyla-25-sep-081.jpg',{o5:10,o8:15}],
+  ['Tropical de Frutas','empacado-tropical-del-frutas.jpg',{o5:11,o8:15}]]},
+ {id:'acompanar',t:'Para acompañar',one:'',lead:0,ic:'cake',stage:'dneyla-pedidos-especiales-2.jpg',thumb:'velas-volcan.jpg',note:'Velas, gaseosas y servilletas para completar la celebración.',items:[
+  ['Velas Volcán','velas-volcan.jpg',{u:7}],
+  ['Gaseosa 1.5 litros','gaseosa-1.5-litros.jpg',{u:9}],
+  ['Gaseosa 2.5 litros','gaseosa-2.5-litros.jpg',{u:11}],
+  ['Servilletas','servilletas.jpg',{u:4}]]}];
+const GAL=[18,20,3,25,28,29,11,13,15,23,24,19,2,12,14,8,9,10,6];
+const MOS=[['3-leches-chocolate','3-leches-fresa','galleta-oreo','napoleon','red-velvet','chocolate','muss-de-maracuya'],['3-leches-genovesa','trufas','arequipe-3-leches-','zanahoria','chocomani','flan-de-caramelo-1','selva-negra-'],['manjar-esapanol','vainilla-con-arequipe','empacado-chocolate','choco-arequipe','pionono','vainilla-dama','empacado-arquipe']];
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const money=v=>'$'+String(Math.round(v*1000)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const longDate=d=>d.toLocaleDateString('es-CO',{weekday:'long',day:'numeric',month:'long'});
+const store={get(k,f){try{const v=localStorage.getItem(k);return v==null?f:JSON.parse(v)}catch(e){return f}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const P={};
+CATS.forEach(c=>c.items.forEach(([n,img,sz,g])=>{const id=c.id+'-'+slug(n);P[id]={id,c,n,img,sz,g:g||''}}));
+const sizes=p=>ORDER.filter(k=>k in p.sz);
+const minPrice=c=>Math.min(...c.items.flatMap(i=>Object.values(i[2])));
+
+/* intro de carga */
+const ld=$('#ld');const hideLd=()=>ld.classList.add('out');
+if(reduce)hideLd();else{addEventListener('load',()=>setTimeout(hideLd,350));setTimeout(hideLd,2200)}
+
+/* cabecera */
+const top=$('#top');const onScroll=()=>top.classList.toggle('solid',scrollY>innerHeight*.55);onScroll();addEventListener('scroll',onScroll,{passive:true});
+
+/* mosaico de portada */
+$('#mosaic').innerHTML=MOS.map(r=>`<div class="mrow">${[...r,...r].map(f=>`<img src="${IMG+f}.jpg" alt="" width="330" height="220">`).join('')}</div>`).join('');
+
+/* carta */
+const card=p=>`<article class="it"><figure class="ph">${p.img?`<img src="${IMG+p.img}" alt="${esc(p.n)} de D'Neyla" loading="lazy" decoding="async" width="400" height="300">`:`<svg aria-hidden="true"><use href="#i-${p.c.ic}"/></svg>`}</figure><div class="bd"><h4>${esc(p.n)}</h4><div class="sz">${sizes(p).map(k=>`<button type="button" class="add" data-k="${p.id}|${k}" aria-label="Agregar ${esc(p.n)}, ${SZ[k]}, ${money(p.sz[k])}"><span>${SZ[k]}</span><b>${money(p.sz[k])}</b><i aria-hidden="true"></i></button>`).join('')}</div></div></article>`;
+const groups=c=>{const out=[];c.items.forEach(([n,,,g])=>{const id=c.id+'-'+slug(n);let L=out[out.length-1];if(!L||L.g!==(g||'')){L={g:g||'',ids:[]};out.push(L)}L.ids.push(id)});return out};
+const grid=$('#grid'),stimg=$('#stimg');
+$('#switch').innerHTML=CATS.map(c=>`<button type="button" class="sw" role="tab" id="sw-${c.id}" data-c="${c.id}" aria-controls="grid" aria-selected="false"><img src="${IMG+c.thumb}" alt="" width="64" height="46">${c.t}</button>`).join('');
+let cur='';
+const show=(id,scroll)=>{const c=CATS.find(x=>x.id===id)||CATS[0];
+ $$('.sw').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.c===c.id)));
+ if(cur!==c.id){stimg.style.opacity=0;const im=new Image();im.onload=im.onerror=()=>{stimg.src=IMG+c.stage;stimg.style.opacity=1};im.src=IMG+c.stage}
+ cur=c.id;
+ $('#sttl').textContent=c.t;$('#stnote').textContent=c.note;$('#stgo').firstChild.textContent=`Ver ${c.items.length} productos `;
+ $('#gttl').textContent=c.t;$('#gnote').textContent=c.items.length+' productos · desde '+money(minPrice(c));
+ grid.innerHTML=groups(c).map(g=>`${g.g?`<p class="sg">${g.g}</p>`:''}<div class="grid">${g.ids.map(id=>card(P[id])).join('')}</div>`).join('');
+ if(scroll)$('#carta').scrollIntoView({behavior:reduce?'auto':'smooth'})};
+$('#switch').addEventListener('click',e=>{const b=e.target.closest('.sw');if(b)show(b.dataset.c,false)});
+$('#switch').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const i=CATS.findIndex(c=>c.id===cur),n=(i+(e.key==='ArrowRight'?1:-1)+CATS.length)%CATS.length;show(CATS[n].id,false);$('#sw-'+CATS[n].id).focus()});
+const fromHash=()=>{const h=location.hash.slice(1);if(CATS.some(c=>c.id===h))show(h,true)};
+show('postres',false);fromHash();addEventListener('hashchange',fromHash);
+$$('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(a.dataset.go,true)}));
+$('#fcats').innerHTML=CATS.map(c=>`<li><a href="#${c.id}">${c.t}</a></li>`).join('');
+
+/* antes de pedir */
+const K=[['postres','Mismo día','Postres','3-leches-fresa.jpg','El mismo día, según existencias','¼, ½ y 1 libra'],['pudines','1 día antes','Pudines','vainilla-con-arequipe.jpg','Un día','¼, ½ y 1 libra'],['cero','3 días antes','Cero Azúcar','cero-azucar-vainilla-con-coco.jpg','Tres días','Unidad, ¼, ½ y 1 libra']];
+$('#kgrid').innerHTML=K.map(([id,tag,t,img,ant,pres])=>{const c=CATS.find(x=>x.id===id);return `<button type="button" class="kc" data-go2="${id}"><div class="kp"><img src="${IMG+img}" alt="" loading="lazy"><span class="tag">${tag}</span></div><h3>${t}</h3><dl><dt>Anticipación:</dt><dd>${ant}</dd><dt>Presentaciones:</dt><dd>${pres}</dd><dt>Desde:</dt><dd>${money(minPrice(c))}</dd></dl></button>`}).join('');
+$('#kgrid').addEventListener('click',e=>{const b=e.target.closest('[data-go2]');if(b)show(b.dataset.go2,true)});
+
+/* carrusel */
+const track=$('#track'),barI=$('#barI');
+const prog=()=>{const max=track.scrollWidth-track.clientWidth;const vis=track.clientWidth/track.scrollWidth;barI.style.width=(vis*100)+'%';barI.style.left=(max>0?track.scrollLeft/max*(100-vis*100):0)+'%'};
+track.addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+const tstep=d=>track.scrollBy({left:d*Math.min(580,track.clientWidth*.85),behavior:reduce?'auto':'smooth'});
+$('#tp').addEventListener('click',()=>tstep(-1));$('#tn').addEventListener('click',()=>tstep(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();tstep(1)}if(e.key==='ArrowLeft'){e.preventDefault();tstep(-1)}});
+let drag=null;track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;drag={x:e.clientX,l:track.scrollLeft};track.style.scrollSnapType='none';track.style.cursor='grabbing'});
+addEventListener('pointermove',e=>{if(drag)track.scrollLeft=drag.l-(e.clientX-drag.x)});
+addEventListener('pointerup',()=>{if(!drag)return;drag=null;track.style.scrollSnapType='';track.style.cursor=''});
+
+/* tortas */
+const gt=$('#gt');
+gt.innerHTML=GAL.map(n=>`<figure><img src="${IMG}dneyla-pedidos-especiales-${n}.jpg" alt="Torta personalizada de D'Neyla" loading="lazy" width="250" height="375"></figure>`).join('');
+const gstep=d=>gt.scrollBy({left:d*gt.clientWidth*.8,behavior:reduce?'auto':'smooth'});
+$('#gp').addEventListener('click',()=>gstep(-1));$('#gn').addEventListener('click',()=>gstep(1));
+gt.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();gstep(1)}if(e.key==='ArrowLeft'){e.preventDefault();gstep(-1)}});
+const OCC=['Cumpleaños','Boda','Grado','Baby shower','Bautizo','Otra'];
+$('#occ').innerHTML=OCC.map((o,i)=>`<label><input type="radio" name="occ" value="${o}"${i?'':' checked'}><span>${o}</span></label>`).join('');
+const qd=$('#qd');qd.min=iso(new Date());
+const qmsg=()=>{const d=parse(qd.value),p=$('#qp').value.trim(),i=$('#qi').value.trim(),o=($('input[name=occ]:checked')||{}).value||'';
+ let t="Hola D'Neyla Manga, quiero cotizar una torta personalizada.\n";
+ if(o)t+=`Ocasión: ${o}\n`;if(d)t+=`Fecha: ${longDate(d)}\n`;if(p)t+=`Personas: ${p}\n`;if(i)t+=`Idea: ${i}\n`;return t};
+const qup=()=>{$('#qgo').href='https://wa.me/'+WA+'?text='+encodeURIComponent(qmsg())};
+['input','change'].forEach(ev=>$('#qf').addEventListener(ev,qup));$('#qf').addEventListener('submit',e=>e.preventDefault());qup();
+
+/* pedido */
+let cart=store.get(KEY,{});if(!cart||typeof cart!=='object')cart={};
+for(const k of Object.keys(cart)){const [id,s]=k.split('|');if(!P[id]||!(s in P[id].sz)||!(cart[k]>0))delete cart[k]}
+const lines=()=>Object.entries(cart).map(([k,n])=>{const [id,s]=k.split('|'),p=P[id];return {k,p,s,n,v:p.sz[s]*n}});
+const label=l=>(l.p.c.one&&l.p.c.id!=='postres'?l.p.c.one+', ':'')+SZ[l.s];
+const bag=$('#bag'),tk=$('#tk'),scrim=$('#scrim'),fab=$('#fab'),go=$('#go'),fecha=$('#fecha'),fh=$('#fh'),ferr=$('#ferr');
+const ent=()=>($('input[name=ent]:checked')||{}).value||'rec';
+const minDay=()=>{const lead=Math.max(0,...lines().map(l=>l.p.c.lead));const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+lead);return {d,lead}};
+const msg=()=>{const L=lines(),tot=L.reduce((a,l)=>a+l.v,0),d=parse(fecha.value);let t="Hola D'Neyla Manga, quiero hacer este pedido:\n";
+ L.forEach(l=>{t+=`• ${l.n} × ${l.p.n} (${label(l)}) — ${money(l.v)}\n`});
+ t+=`Total productos: ${money(tot)}\n`;
+ t+=ent()==='dom'?`Entrega: domicilio a ${$('#dir').value.trim()}\n`:'Entrega: recojo en Bahía Pádel, Manga\n';
+ if(d)t+=`Para el: ${longDate(d)}\n`;
+ const nom=$('#nom').value.trim(),nota=$('#nota').value.trim();
+ if(nom)t+=`A nombre de: ${nom}\n`;if(nota)t+=`Notas: ${nota}\n`;return t};
+const problems=()=>{const out=[];const d=parse(fecha.value),m=minDay();
+ if(!d)out.push('el día');else if(d<m.d)out.push('un día disponible');
+ if(!$('#nom').value.trim())out.push('tu nombre');
+ if(ent()==='dom'&&!$('#dir').value.trim())out.push('la dirección');return out};
+const refreshForm=()=>{const m=minDay();fecha.min=iso(m.d);const d=parse(fecha.value);
+ let h=m.lead===0?'Postres y empacados salen el mismo día, según existencias.':m.lead===1?'Por los pudines, lo más pronto es mañana.':'Por la línea Cero Azúcar, lo más pronto es el '+longDate(m.d)+'.';
+ let warn=false;if(d&&d<m.d){h='Ese día no alcanzamos: '+h.charAt(0).toLowerCase()+h.slice(1);warn=true}else if(d&&d.getDay()===0){h='Los domingos el punto está cerrado; elige otro día.';warn=true}
+ fh.textContent=h;fh.classList.toggle('warn',warn);
+ $('#dirw').hidden=ent()!=='dom';
+ const bad=problems();go.setAttribute('aria-disabled',String(!!bad.length||!lines().length));
+ go.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg());
+ if(!ferr.hidden&&!bad.length)ferr.hidden=true};
+const draw=()=>{const L=lines(),n=L.reduce((a,l)=>a+l.n,0),tot=L.reduce((a,l)=>a+l.v,0);
+ $('#bagn').textContent=n;$('#bagt').textContent=n?'Tu pedido · '+money(tot):'Tu pedido';
+ fab.classList.toggle('on',n>0);$('#fabn').textContent='Ver pedido · '+n+(n===1?' producto':' productos');$('#fabt').textContent=money(tot);
+ $('#sum').textContent=money(tot);
+ $('#lines').innerHTML=L.length?L.map(l=>`<div class="ln" data-k="${l.k}">${l.p.img?`<img src="${IMG+l.p.img}" alt="">`:'<span class="np"></span>'}<div><b>${esc(l.p.n)}</b><small>${esc(label(l))} · ${money(l.p.sz[l.s])} c/u</small></div><b class="lv">${money(l.v)}</b><div class="qt"><button type="button" data-d="-1" aria-label="Quitar uno de ${esc(l.p.n)}">−</button><output aria-label="Cantidad">${l.n}</output><button type="button" data-d="1" aria-label="Agregar otro ${esc(l.p.n)}">+</button></div></div>`).join(''):'<p class="none">Tu pedido está vacío. Elige un postre en la carta y toca la presentación que quieres.</p>';
+ $('#totw').hidden=!L.length;$('#form').hidden=!L.length;
+ refreshForm()};
+const save=()=>store.set(KEY,cart);
+const add=(k,d)=>{cart[k]=(cart[k]||0)+d;if(cart[k]<=0)delete cart[k];save();draw()};
+let last=null,tt=0;const toast=$('#toast');
+const showToast=t=>{$('#toastt').textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),3800)};
+grid.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;const k=b.dataset.k,[id,s]=k.split('|');add(k,1);last=k;
+ showToast(P[id].n+' · '+SZ[s]+' agregado');b.classList.add('ok');setTimeout(()=>b.classList.remove('ok'),600);
+ bag.classList.remove('pop');void bag.offsetWidth;bag.classList.add('pop')});
+$('#undo').addEventListener('click',()=>{if(last){add(last,-1);last=null}toast.classList.remove('on')});
+$('#lines').addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(b)add(b.closest('.ln').dataset.k,+b.dataset.d)});
+$('#clr').addEventListener('click',()=>{cart={};save();draw()});
+['input','change'].forEach(ev=>$('#form').addEventListener(ev,refreshForm));
+go.addEventListener('click',e=>{const bad=problems();if(!lines().length){e.preventDefault();return}
+ if(bad.length){e.preventDefault();ferr.hidden=false;ferr.textContent='Para enviarlo nos falta '+bad.join(', ').replace(/, ([^,]*)$/,' y $1')+'.';
+  (bad[0]==='tu nombre'?$('#nom'):bad[0]==='la dirección'?$('#dir'):fecha).focus()}});
+let opener=null;
+const open=()=>{opener=document.activeElement;tk.classList.add('open');scrim.hidden=false;toast.classList.remove('on');setTimeout(()=>$('#tkx').focus(),60)};
+const close=()=>{tk.classList.remove('open');scrim.hidden=true;if(opener&&opener.focus)opener.focus()};
+bag.addEventListener('click',open);fab.addEventListener('click',open);$('#see').addEventListener('click',open);
+$('#tkx').addEventListener('click',close);scrim.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tk.classList.contains('open'))close()});
+
+$$('a.wa').forEach(a=>a.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Hola D'Neyla Manga, "));
+$('#yr').textContent=new Date().getFullYear();
+draw();
+}
+</script>
+</body>
+</html>
