@@ -7,7 +7,7 @@
 <meta name="description" content="D'Neyla Repostería, repostería artesanal en Cartagena desde 1995, ahora en Manga dentro de Bahía Pádel & Social Club. Postres, pudines, Cero Azúcar y tortas por encargo.">
 <meta name="theme-color" content="#46211f">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/logo-badge.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:title" content="D'Neyla · Repostería artesanal desde 1995, ahora en Manga">
 <meta property="og:description" content="Postres, pudines y tortas por encargo dentro de Bahía Pádel & Social Club, Manga. Lunes a sábado, 10 a. m. – 7 p. m.">
 <meta property="og:image" content="img/3-leches-fresa.jpg">
@@ -58,15 +58,16 @@ h2{font:700 clamp(36px,4.6vw,56px)/1.05 var(--f);color:var(--choco);margin:0 0 1
 /* intro de carga */
 .loader{position:fixed;inset:0;z-index:100;background:#fff3dc;display:grid;place-items:center;transition:opacity .6s ease,visibility 0s .6s}
 .loader.out{opacity:0;visibility:hidden}
-.lgb{width:min(260px,56vw);aspect-ratio:1;border-radius:50%;background:#df8a99;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(150,60,80,.25);animation:rise .9s ease both}
-.lgb img{width:82%;height:auto}
+.lgb{width:min(260px,56vw);aspect-ratio:1;border-radius:50%;box-shadow:0 20px 50px rgba(74,44,29,.25);animation:rise .9s ease both}
+.lgb img{width:100%;height:100%}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
 
 /* cabecera */
 .top{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;gap:8px;min-height:80px;padding:0 max(5vw,16px) 0 calc(max(5vw,16px) + 166px);color:#fff;transition:background .3s,min-height .3s,box-shadow .3s,color .3s}
 .top.solid{background:var(--cream);color:var(--choco);min-height:68px;box-shadow:0 6px 24px rgba(70,33,31,.08)}
-.badge{position:absolute;left:max(5vw,16px);top:18px;width:152px;height:152px;border-radius:50%;background:#df8a99;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 10px 30px rgba(40,15,12,.18);transition:transform .35s ease;transform-origin:top left}
-.badge img,.fbadge img{width:84%;height:auto}
+.badge{position:absolute;left:max(5vw,16px);top:18px;width:152px;height:152px;border-radius:50%;display:block;text-decoration:none;box-shadow:0 10px 30px rgba(40,15,12,.18);transition:transform .35s ease;transform-origin:top left}
+.badge img,.fbadge img{position:absolute;inset:0;width:100%;height:100%;transition:opacity .3s}
+.badge .mk{opacity:0}.top.solid .badge .sl{opacity:0}.top.solid .badge .mk{opacity:1}
 .top.solid .badge{transform:scale(.46) translateY(-14px)}
 .nav{display:flex;gap:2px;margin-left:auto}
 .nav a{padding:10px 14px;text-decoration:none;font-weight:600;font-size:16px;border-radius:999px;display:flex;align-items:center;gap:6px}
@@ -77,7 +78,7 @@ h2{font:700 clamp(36px,4.6vw,56px)/1.05 var(--f);color:var(--choco);margin:0 0 1
 .bag em{font-style:normal;min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--rose);color:#fff;display:grid;place-items:center;font-size:13px}
 .bag.pop em{animation:pop .4s ease}@keyframes pop{40%{transform:scale(1.3)}}
 @media(max-width:940px){.nav{display:none}.bag{margin-left:auto}}
-@media(max-width:600px){.top{padding-left:max(5vw,16px);min-height:68px}.badge{width:96px;height:96px;top:12px}.top.solid .badge{transform:scale(.62) translateY(-6px)}.bag .bt{display:none}.bag{padding-left:8px}}
+@media(max-width:600px){.top{padding-left:max(5vw,16px);min-height:68px}.badge{width:96px;height:96px;top:12px}.badge .sl{opacity:0}.badge .mk{opacity:1}.top.solid .badge{transform:scale(.62) translateY(-6px)}.bag .bt{display:none}.bag{padding-left:8px}}
 
 /* portada */
 .hero{position:relative;min-height:max(640px,100svh);overflow:hidden;background:#46211f;color:#fff;display:flex;align-items:center}
@@ -237,7 +238,7 @@ legend{font-weight:600;font-size:14px;color:var(--choco);margin-bottom:8px;paddi
 
 /* pie */
 footer{position:relative;background:var(--foot);color:#e9d6cc;border-radius:36px 36px 0 0;margin-top:80px;padding:110px 0 28px;font-size:15px}
-.fbadge{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:#df8a99;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 0 0 8px var(--bg)}
+.fbadge{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:170px;height:170px;border-radius:50%;text-decoration:none;box-shadow:0 0 0 8px var(--bg)}
 .fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:32px}
 footer h3{font:600 20px/1.2 var(--f);color:#fff;margin:0 0 12px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
@@ -284,14 +285,14 @@ footer .pill{margin-top:8px}
 </style>
 </head>
 <body>
-<div class="loader" id="ld" aria-hidden="true"><div class="lgb"><img src="img/logo-dneyla.png" alt="" width="640" height="640"></div></div>
+<div class="loader" id="ld" aria-hidden="true"><div class="lgb"><img src="img/bcc-sello.png" alt="" width="720" height="720"></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="i-cake" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M10 52V36l44-14v30z"/><path d="M10 44h44"/><circle cx="46" cy="16" r="4"/></g></symbol>
  <symbol id="i-cookie" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="32" cy="32" r="22"/><circle cx="25" cy="25" r="2"/><circle cx="39" cy="24" r="2"/><circle cx="36" cy="39" r="2"/><circle cx="23" cy="38" r="2"/></g></symbol>
 </svg>
 
 <header class="top" id="top">
- <a class="badge" href="#inicio" aria-label="D'Neyla, volver al inicio"><img src="img/logo-dneyla.png" alt="D'Neyla Repostería, desde 1995" width="640" height="640"></a>
+ <a class="badge" href="#inicio" aria-label="Bahía Coffee Club, volver al inicio"><img class="sl" src="img/bcc-sello.png" alt="Bahía Coffee Club · Café de muelle · Cartagena" width="720" height="720"><img class="mk" src="img/bcc-marca.png" alt="" width="287" height="287"></a>
  <nav class="nav" aria-label="Secciones"><a href="#carta">Carta</a><a href="#tortas">Tortas por encargo</a><a href="#preguntas">Preguntas</a><a href="#visitanos">Visítanos</a></nav>
  <button class="bag" id="bag" type="button" aria-haspopup="dialog" aria-controls="tk"><span class="bt" id="bagt">Tu pedido</span><em id="bagn">0</em></button>
 </header>
@@ -391,7 +392,7 @@ footer .pill{margin-top:8px}
 </section>
 
 <footer id="visitanos">
- <a class="fbadge" href="#inicio" aria-label="D'Neyla, volver al inicio"><img src="img/logo-dneyla.png" alt="D'Neyla Repostería, desde 1995" width="640" height="640"></a>
+ <a class="fbadge" href="#inicio" aria-label="Bahía Coffee Club, volver al inicio"><img src="img/bcc-sello.png" alt="Bahía Coffee Club" width="720" height="720"></a>
  <div class="wrap">
   <div class="fcols">
    <div><h3>Punto Manga</h3><p>Calle 29 #18B-29, Manga<br>Dentro de Bahía Pádel &amp; Social Club, cuarta avenida, al lado de la veterinaria Mascotas.<br>Cartagena de Indias</p><a class="pill line" href="https://www.google.com/maps/search/?api=1&amp;query=Bah%C3%ADa%20P%C3%A1del%20Social%20Club%20Calle%2029%2018B-29%20Manga%20Cartagena" target="_blank" rel="noopener">Cómo llegar <span class="ar">→</span></a></div>
