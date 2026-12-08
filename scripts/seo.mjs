@@ -20,7 +20,7 @@ const NEGOCIO = {
   // "Dneyla Manga" es el nombre con que aparece la ficha de Google.
   alterno: ['Dneyla Manga', "D'Neyla Repostería · Manga"],
   marca: "D'Neyla",
-  descripcion: "Punto de D'Neyla Repostería en Manga, Cartagena, dentro de Bahía Pádel & Social Club. Postres, pudines, línea Cero Azúcar, empacados y tortas por encargo, para recoger en el punto o con domicilio en Cartagena.",
+  descripcion: "Pudines y postres en Cartagena: punto de D'Neyla Repostería en Manga, dentro de Bahía Pádel & Social Club. Pudines por libra, postres tres leches, selva negra y napoleón, línea Cero Azúcar, empacados y tortas por encargo, para recoger en el punto o con domicilio en Cartagena.",
   telefono: '+573017095480',
   telefonoVisible: '+57 301 709 5480',
   whatsapp: 'https://wa.me/573017095480',
@@ -33,6 +33,7 @@ const NEGOCIO = {
   // Ficha de Google (Perfil de Empresa) del punto y su ubicación en el mapa.
   mapa: 'https://maps.google.com/?cid=8097514969054158791',
   geo: { lat: 10.4169669, lng: -75.5370548 },
+  resenas: 'https://g.page/r/Ccef4T32JmBwEBE/review',
   horario: { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], abre: '10:00', cierra: '19:00' },
   horarioTexto: 'Lunes a sábado, 10:00 a. m. – 7:00 p. m. Domingo cerrado.',
   pagos: ['Nequi', 'Daviplata', 'Transferencia bancaria', 'Efectivo', 'Datáfono', 'Link de pago'],
@@ -193,6 +194,7 @@ ${NEGOCIO.horarioTexto}
 - WhatsApp: ${NEGOCIO.telefonoVisible} (${NEGOCIO.whatsapp})
 - Entrega: recogida en el punto de Manga o domicilio en Cartagena (el domicilio se cobra aparte).
 - Pagos: ${NEGOCIO.pagos.join(', ')}.
+- Reseñas en Google: ${NEGOCIO.resenas}
 
 ## Anticipación
 ${CATS.filter(c => c.one).map(c => `- ${c.t}: ${anticipacion(c)}.`).join('\n')}
