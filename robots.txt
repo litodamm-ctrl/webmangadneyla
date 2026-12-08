@@ -1,0 +1,5 @@
+# Buscadores y asistentes de IA pueden leer todo el sitio.
+User-agent: *
+Allow: /
+
+Sitemap: https://dneylamanga.netlify.app/sitemap.xml
