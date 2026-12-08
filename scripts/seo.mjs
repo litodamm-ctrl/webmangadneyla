@@ -17,7 +17,8 @@ const SITE = (process.env.URL || 'https://dneylamanga.netlify.app').replace(/\/+
 // Datos del punto: los mismos que se ven en la web.
 const NEGOCIO = {
   nombre: "D'Neyla Manga",
-  alterno: "D'Neyla Repostería · Manga",
+  // "Dneyla Manga" es el nombre con que aparece la ficha de Google.
+  alterno: ['Dneyla Manga', "D'Neyla Repostería · Manga"],
   marca: "D'Neyla",
   descripcion: "Punto de D'Neyla Repostería en Manga, Cartagena, dentro de Bahía Pádel & Social Club. Postres, pudines, línea Cero Azúcar, empacados y tortas por encargo, para recoger en el punto o con domicilio en Cartagena.",
   telefono: '+573017095480',
@@ -29,7 +30,9 @@ const NEGOCIO = {
   region: 'Bolívar',
   pais: 'CO',
   club: 'Bahía Pádel & Social Club',
-  mapa: 'https://www.google.com/maps/search/?api=1&query=Bah%C3%ADa%20P%C3%A1del%20Social%20Club%20Calle%2029%2018B-29%20Manga%20Cartagena',
+  // Ficha de Google (Perfil de Empresa) del punto y su ubicación en el mapa.
+  mapa: 'https://maps.google.com/?cid=8097514969054158791',
+  geo: { lat: 10.4169669, lng: -75.5370548 },
   horario: { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], abre: '10:00', cierra: '19:00' },
   horarioTexto: 'Lunes a sábado, 10:00 a. m. – 7:00 p. m. Domingo cerrado.',
   pagos: ['Nequi', 'Daviplata', 'Transferencia bancaria', 'Efectivo', 'Datáfono', 'Link de pago'],
@@ -86,6 +89,8 @@ const negocio = {
   telephone: NEGOCIO.telefono,
   address: direccion,
   hasMap: NEGOCIO.mapa,
+  geo: { '@type': 'GeoCoordinates', latitude: NEGOCIO.geo.lat, longitude: NEGOCIO.geo.lng },
+  sameAs: [NEGOCIO.mapa],
   containedInPlace: { '@type': 'SportsActivityLocation', name: NEGOCIO.club, address: direccion },
   areaServed: { '@type': 'City', name: NEGOCIO.ciudad },
   openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: NEGOCIO.horario.dias, opens: NEGOCIO.horario.abre, closes: NEGOCIO.horario.cierra }],
