@@ -1,4 +1,15 @@
+[build]
+  # Genera canonical, datos estructurados, carta en HTML, robots.txt, sitemap.xml y llms.txt
+  # con la URL principal del sitio (si se conecta un dominio, se actualiza solo).
+  command = "node scripts/seo.mjs"
+  publish = "."
+
 [[headers]]
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
