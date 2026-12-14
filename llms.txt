@@ -111,6 +111,9 @@ Con Nequi, Daviplata, transferencia bancaria, efectivo, datáfono o link de pago
 
 ## Páginas
 - Inicio: https://dneylamanga.netlify.app/
+- Pudines en Cartagena, por libra: https://dneylamanga.netlify.app/pudines-cartagena/
+- Postres en Cartagena, para recoger o a domicilio: https://dneylamanga.netlify.app/postres-cartagena/
+- Instagram: https://www.instagram.com/dneylamanga
 - Carta: https://dneylamanga.netlify.app/#carta
 - Tortas por encargo: https://dneylamanga.netlify.app/#tortas
 - Preguntas frecuentes: https://dneylamanga.netlify.app/#preguntas
