@@ -37,8 +37,8 @@ const NEGOCIO = {
   instagram: 'https://www.instagram.com/dneylamanga',
   // Código de la etiqueta HTML de Google Search Console (solo el valor de content).
   verificacionGoogle: 'yy3Vsp47-DVpVUlfEVqD0nfQM9BL345lshcRB0HVJUU',
-  horario: { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], abre: '10:00', cierra: '19:00' },
-  horarioTexto: 'Lunes a sábado, 10:00 a. m. – 7:00 p. m. Domingo cerrado.',
+  horario: { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], abre: '12:00', cierra: '21:00' },
+  horarioTexto: 'Lunes a sábado, 12:00 m. – 9:00 p. m. Domingo cerrado.',
   pagos: ['Nequi', 'Daviplata', 'Transferencia bancaria', 'Efectivo', 'Datáfono', 'Link de pago'],
   imagen: { archivo: '3-leches-fresa.jpg', ancho: 1100, alto: 733, alt: "Tres leches de fresa de D'Neyla" },
 };
